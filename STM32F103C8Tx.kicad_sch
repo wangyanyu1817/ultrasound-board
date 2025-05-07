@@ -4364,16 +4364,6 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 71.12) (xy 105.41 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7722a094-15cb-4739-bb4b-83dd7ead0f1e")
-	)
-	(wire
-		(pts
 			(xy 198.12 102.87) (xy 201.93 102.87)
 		)
 		(stroke
@@ -4421,16 +4411,6 @@
 			(type default)
 		)
 		(uuid "7f6ee6e2-39b2-4eaf-88a9-5db2a696011a")
-	)
-	(wire
-		(pts
-			(xy 102.87 66.04) (xy 105.41 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81a5295e-98e7-4002-b715-ff27cc0dd6b6")
 	)
 	(wire
 		(pts
@@ -4952,6 +4932,36 @@
 		)
 		(uuid "fe012b46-16f0-4d9a-8188-ef44c6ddb1e1")
 	)
+	(label "BOOT0"
+		(at 212.09 115.57 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "129a9205-8200-4a6d-ae0c-038f01b18077")
+	)
+	(label "BOOT0"
+		(at 105.41 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "33dfc8af-c755-42b9-9c95-c5112de6121c")
+	)
+	(label "NRST"
+		(at 209.55 132.08 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "48617076-d371-493b-bf7a-92a01e0374bf")
+	)
 	(label "SYS_JTMS-SWDIO"
 		(at 215.9 60.96 0)
 		(effects
@@ -4982,48 +4992,6 @@
 		)
 		(uuid "7f75781a-c129-40b9-9298-527199f83a98")
 	)
-	(label "BOOT0"
-		(at 212.09 115.57 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8a39ab62-5492-42a0-8913-cb9b21b04fc8")
-		(property "插入图纸页参考" "${INTERSHEET_REFS}"
-			(at 214.2808 115.57 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(label "NRST"
-		(at 209.55 132.08 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8ac624b3-edc5-4354-8d85-9168222cacf7")
-		(property "插入图纸页参考" "${INTERSHEET_REFS}"
-			(at 211.7408 132.08 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(label "SYS_JTMS-SWDIO"
 		(at 138.43 99.06 0)
 		(effects
@@ -5044,6 +5012,16 @@
 		)
 		(uuid "b9b66b2b-d8c8-4f76-9146-948d3363b26f")
 	)
+	(label "NRST"
+		(at 105.41 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cac8be4d-1fc3-4c75-a898-55d20faa3b93")
+	)
 	(label "PA0"
 		(at 138.43 66.04 0)
 		(effects
@@ -5053,26 +5031,6 @@
 			(justify left bottom)
 		)
 		(uuid "d9af5c26-d8f7-4a35-b577-ac0df2bf31e9")
-	)
-	(label "NRST"
-		(at 102.87 66.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ec32a3df-19d1-47b4-8602-fd204be081c0")
-	)
-	(label "BOOT0"
-		(at 102.87 71.12 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ff632d0b-5b08-463b-b444-4411236a4b11")
 	)
 	(global_label "PB2"
 		(shape bidirectional)
