@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "PGA460TPW")(type "KiCad")(uri "${KIPRJMOD}/PGA460TPW.kicad_sym")(options "")(descr ""))
+)
