@@ -1,0 +1,3142 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "43ff20cf-ea62-4094-9c4f-b4819d6e5502")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:Polyfuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "F"
+				(at -2.54 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Polyfuse"
+				(at 2.54 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 1.27 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "resettable fuse PTC PPTC polyfuse polyswitch"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "*polyfuse* *PTC*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Polyfuse_0_1"
+				(polyline
+					(pts
+						(xy -1.524 2.54) (xy -1.524 1.524) (xy 1.524 -1.524) (xy 1.524 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.762 2.54)
+					(end 0.762 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Polyfuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "Value" "R_Small"
+				(at 1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor, small symbol"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_Small_0_1"
+				(rectangle
+					(start -0.762 1.778)
+					(end 0.762 -1.778)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 0.762)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.762)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Diode:SS34"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SS34"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:D_SMA"
+				(at 0 -4.445 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "40V 3A Schottky Diode, SMA"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "D*SMA*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SS34_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SS34_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Driver_FET:ZXGD3002E6"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U1"
+				(at 2.1433 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SL27511A/C46061828"
+				(at 2.1433 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+				(at 0 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.diodes.com/_files/datasheets/ZXGD3002E6.pdf"
+				(at -8.89 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "是一款4A峰值源电流和8A峰值灌电流驱动的单通道、高速、低侧栅极驱动器，能够有效且安全地驱动MOSFET、IGBT和新兴的WBG功率开关。低传播延迟和紧凑的SOT23封装可实现数百kHz的快速开关。非常适合服务器和电信电源的同步整流驱动，其中同步MOSFET的死区时间精度直接影响转换器的效率。宽VDD工作范围为4.5V至20V，可有效驱动MOSFET或GaN功率开关。集成的欠压锁定（UVLO）保护可确保在异常条件下输出保持低电平。独立输入范围为 -5V至24V，可确保在寄生电感引起的下冲或过冲情况下稳定运行。输入阈值与TTL输入兼容。"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "gate driver"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "ZXGD3002E6_0_1"
+				(rectangle
+					(start -10.16 5.08)
+					(end 10.16 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "ZXGD3002E6_1_1"
+				(pin input line
+					(at -12.7 2.54 0)
+					(length 2.54)
+					(name "IN+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -2.54 0)
+					(length 2.54)
+					(name "IN-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "OUTH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "OUTL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "PCM_Elektuur:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "capacitor, non-polarized/bipolar"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Indicator" "+"
+				(at -1.27 3.175 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Rating" "V"
+				(at -0.635 -3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "C cap capacitor non-polarized bipolar"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_1_1"
+				(rectangle
+					(start -1.905 1.1938)
+					(end 1.905 0.4318)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -1.905 -0.4318)
+					(end 1.905 -1.1938)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 3.8862)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 3.8862)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "C_1_2"
+				(polyline
+					(pts
+						(xy -1.905 0.4318) (xy 1.905 0.4318) (xy 1.905 1.4986) (xy -1.905 1.4986) (xy -1.905 0.4318) (xy -1.8034 0.5334)
+						(xy -1.8034 1.397) (xy 1.8034 1.397) (xy 1.8034 0.5334) (xy -1.8034 0.5334) (xy -1.905 0.4318)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 -1.4986) (xy 1.905 -1.4986) (xy 1.905 -0.4318) (xy -1.905 -0.4318) (xy -1.905 -1.4986)
+						(xy -1.8034 -1.397) (xy -1.8034 -0.5334) (xy 1.8034 -0.5334) (xy 1.8034 -1.397) (xy -1.8034 -1.397)
+						(xy -1.905 -1.4986)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 3.5814)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 3.5814)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "PCM_Elektuur:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.54 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Indicator" "+"
+				(at -3.175 3.175 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Rating" "W"
+				(at 2.54 -3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_1_1"
+				(polyline
+					(pts
+						(xy -1.524 -3.429) (xy 1.524 -3.429) (xy 1.524 3.429) (xy -1.524 3.429) (xy -1.524 -3.429) (xy -1.27 -3.175)
+						(xy -1.27 3.175) (xy 1.27 3.175) (xy 1.27 -3.175) (xy -1.27 -3.175) (xy -1.524 -3.429)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 1.651)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.651)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "R_1_2"
+				(polyline
+					(pts
+						(xy -0.508 -3.429) (xy 1.524 -3.429) (xy 1.524 3.429) (xy -0.508 3.429) (xy -0.508 3.175) (xy 1.27 3.175)
+						(xy 1.27 -3.175) (xy -0.508 -3.175) (xy -0.508 -3.429)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 1.651)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.651)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "R_1_3"
+				(polyline
+					(pts
+						(xy 0 3.4798) (xy 0 3.2004) (xy 0.7112 2.794) (xy -1.1938 1.6764) (xy 0.7112 0.5588) (xy -1.1938 -0.5588)
+						(xy 0.7112 -1.6764) (xy -1.1938 -2.794) (xy 0 -3.4798) (xy 0 -3.2004) (xy -0.7112 -2.794) (xy 1.1938 -1.6764)
+						(xy -0.7112 -0.5588) (xy 1.1938 0.5588) (xy -0.7112 1.6764) (xy 1.1938 2.794) (xy 0 3.4798)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 1.6002)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.6002)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "R_1_4"
+				(polyline
+					(pts
+						(xy 0 4.5466) (xy 0 4.2672) (xy 0.0508 4.2418) (xy 1.016 3.683) (xy -1.524 2.2098) (xy 1.016 0.7366)
+						(xy -1.524 -0.7366) (xy 1.016 -2.2098) (xy -1.524 -3.683) (xy -0.0762 -4.5212) (xy 0 -4.5466)
+						(xy 0 -4.2672) (xy -0.0508 -4.2418) (xy -1.016 -3.683) (xy 1.524 -2.2098) (xy -1.016 -0.7366)
+						(xy 1.524 0.7366) (xy -1.016 2.2098) (xy 1.524 3.683) (xy 0.0762 4.5212) (xy 0 4.5466)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 0.5334)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 0.5334)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_FET:IRLZ44N"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "IRLZ44N"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+				(at 5.08 -1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.irf.com/product-info/datasheets/data/irlz44n.pdf"
+				(at 5.08 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" "47A Id, 55V Vds, 22mOhm Rds Single N-Channel HEXFET Power MOSFET, TO-220AB"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "N-Channel HEXFET MOSFET Logic-Level"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TO?220*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "IRLZ44N_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "IRLZ44N_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 152.4 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0424803c-2cc3-4aae-bdbb-b91cde6e54ef")
+	)
+	(junction
+		(at 105.41 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8ed6c9fe-7307-4be9-a222-69b0183ab3be")
+	)
+	(junction
+		(at 165.1 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c777a48c-2ce7-4ddf-8457-50bbf8715021")
+	)
+	(junction
+		(at 165.1 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cb824de9-364a-4f1c-9639-0cc05d79bf41")
+	)
+	(junction
+		(at 156.21 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df22ac28-88fa-4b2a-9004-30ecf5fc86c1")
+	)
+	(junction
+		(at 109.22 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eca9d9a8-af4a-4cec-811b-cba9696c8d6b")
+	)
+	(wire
+		(pts
+			(xy 165.1 113.03) (xy 165.1 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0058c2e3-94c6-4022-b378-5724e2be5056")
+	)
+	(wire
+		(pts
+			(xy 165.1 67.31) (xy 165.1 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d812118-b1bf-43a0-80c3-b3b1b0edea46")
+	)
+	(wire
+		(pts
+			(xy 165.1 95.25) (xy 165.1 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12a55066-62cd-4860-9a65-97216e86bdb4")
+	)
+	(wire
+		(pts
+			(xy 97.79 73.66) (xy 105.41 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "184a0ac3-de09-433f-80b5-cecee7dbbfe0")
+	)
+	(wire
+		(pts
+			(xy 165.1 77.47) (xy 172.72 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d6496ec-ccb5-4987-8311-1d0e0c1ce7f7")
+	)
+	(wire
+		(pts
+			(xy 156.21 113.03) (xy 165.1 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fe2266a-32c9-45fc-825f-6ed8a96ba036")
+	)
+	(wire
+		(pts
+			(xy 165.1 77.47) (xy 165.1 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "204b1247-3a48-4ac2-b881-371ae7182884")
+	)
+	(wire
+		(pts
+			(xy 95.25 92.71) (xy 95.25 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22e1b6b3-6055-472b-a34e-ba70a53abfa4")
+	)
+	(wire
+		(pts
+			(xy 133.35 92.71) (xy 152.4 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23083610-250c-44a0-9733-84cb5170fd92")
+	)
+	(wire
+		(pts
+			(xy 156.21 90.17) (xy 156.21 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "284ae8ca-5b12-4553-b1c9-f0f68ed31a40")
+	)
+	(wire
+		(pts
+			(xy 156.21 90.17) (xy 152.4 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a5ff534-c013-4fe9-8883-113fc9068984")
+	)
+	(wire
+		(pts
+			(xy 143.51 67.31) (xy 147.32 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d7ff80f-62fd-4528-9fbe-9b0e05b92e4c")
+	)
+	(wire
+		(pts
+			(xy 121.92 87.63) (xy 133.35 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4962b9b0-6a2c-477a-aa48-6293a40488ec")
+	)
+	(wire
+		(pts
+			(xy 109.22 62.23) (xy 109.22 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b1d0405-1065-429e-9b6c-f53318838db9")
+	)
+	(wire
+		(pts
+			(xy 180.34 77.47) (xy 185.42 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b2c634e-8031-4ff8-b4d2-113e9fd181e1")
+	)
+	(wire
+		(pts
+			(xy 121.92 92.71) (xy 123.19 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52e35200-21d0-4fb1-a6b2-2b545a972048")
+	)
+	(wire
+		(pts
+			(xy 105.41 62.23) (xy 109.22 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54c76a9c-db23-4d43-8867-a966f8ec6919")
+	)
+	(wire
+		(pts
+			(xy 152.4 87.63) (xy 152.4 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65bb23ca-c035-4556-b641-177f77f1693e")
+	)
+	(wire
+		(pts
+			(xy 152.4 92.71) (xy 152.4 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dd9a24a-d56d-4a4b-8ae8-c268cb55b0c5")
+	)
+	(wire
+		(pts
+			(xy 157.48 90.17) (xy 156.21 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78a2efe9-9f07-4513-ac53-5e62952470fe")
+	)
+	(wire
+		(pts
+			(xy 151.13 77.47) (xy 154.94 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f24acc0-71b0-4d35-a17e-0f6653856b4a")
+	)
+	(wire
+		(pts
+			(xy 105.41 62.23) (xy 105.41 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83fb8c84-9711-4f39-bd66-af13d4c675ae")
+	)
+	(wire
+		(pts
+			(xy 162.56 77.47) (xy 165.1 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a9f5f87-739b-40f5-a8bc-a6344073d7a4")
+	)
+	(wire
+		(pts
+			(xy 156.21 106.68) (xy 156.21 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a35f8f3a-0eeb-4021-8be2-878b5c35eb5a")
+	)
+	(wire
+		(pts
+			(xy 95.25 99.06) (xy 109.22 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9b8ba6d-2e17-4679-8d94-e944592c25ec")
+	)
+	(wire
+		(pts
+			(xy 152.4 67.31) (xy 154.94 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b240798d-fa09-4678-bada-47771b96411f")
+	)
+	(wire
+		(pts
+			(xy 162.56 67.31) (xy 165.1 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be02693d-77ce-4b02-b52d-f0faa332bc88")
+	)
+	(wire
+		(pts
+			(xy 109.22 97.79) (xy 109.22 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf76fcf5-daee-4ef3-83fb-8185b6db70b2")
+	)
+	(wire
+		(pts
+			(xy 92.71 87.63) (xy 96.52 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6896460-2462-4be8-acca-f4b678f612d2")
+	)
+	(wire
+		(pts
+			(xy 96.52 92.71) (xy 95.25 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd4ec5b3-b0c7-4b3e-98e0-479325e42b3e")
+	)
+	(wire
+		(pts
+			(xy 109.22 99.06) (xy 109.22 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4ae13fd-09ad-431f-a278-b91222fcf8a7")
+	)
+	(wire
+		(pts
+			(xy 143.51 87.63) (xy 152.4 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e56383e8-7419-493d-b705-78b0672297e5")
+	)
+	(wire
+		(pts
+			(xy 97.79 62.23) (xy 105.41 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc728ee4-bfae-403a-ac44-47456a91935c")
+	)
+	(hierarchical_label "IN"
+		(shape input)
+		(at 92.71 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "13f313ec-99d6-4c6b-9fc6-9eed4d018b74")
+	)
+	(hierarchical_label "VCC_+24V"
+		(shape input)
+		(at 151.13 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1ae685e0-d924-4c00-a087-d7d481d5a635")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 165.1 120.65 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "493af153-faca-4f84-8093-d54cc0870d26")
+	)
+	(hierarchical_label "VDD_5V"
+		(shape input)
+		(at 143.51 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6aa5d7e5-0df5-41ac-8fbb-461950a0d53a")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 109.22 101.6 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a5ebe78b-356c-4aef-998c-8e5c2e851379")
+	)
+	(hierarchical_label "VDD_5V"
+		(shape input)
+		(at 97.79 62.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dfa8f6b5-a784-4215-aca1-0172074a8e13")
+	)
+	(hierarchical_label "OUT"
+		(shape output)
+		(at 185.42 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "efa47758-55cd-48d7-8438-663c6450dabb")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 97.79 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fbf5602f-541d-42b4-af5e-59e5fea6d568")
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 158.75 67.31 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2d39f924-5100-4a28-a3f0-ea4c2edc7c73")
+		(property "Reference" "D26"
+			(at 160.3375 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "green/0603"
+			(at 160.3375 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 158.75 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 158.75 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 158.75 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 158.75 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "f1c44f59-250b-4280-906d-f219be7d3979")
+		)
+		(pin "1"
+			(uuid "74874602-abd8-4855-92ec-a5a2328d7af1")
+		)
+		(instances
+			(project ""
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/114da911-fa7d-4c1e-8760-58a6309b4697"
+					(reference "D33")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/138ec4f0-940d-4966-9628-b38ed9ce5159"
+					(reference "D28")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/2c05d20f-fe64-4da4-a96b-7bebf0be1e8f"
+					(reference "D29")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/5fbdea54-c0cb-47de-a4f0-5372ead273e2"
+					(reference "D31")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7a89c8e8-7e7d-44be-8ed9-2d57a2e3d3dd"
+					(reference "D26")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7ac26ecc-d6c8-46df-982f-a208b7e7c3a8"
+					(reference "D30")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d030c90f-33e3-4bb4-afc2-849670b4e5ba"
+					(reference "D32")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d756341d-8807-450a-bc5d-b3e32a03528b"
+					(reference "D27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 149.86 67.31 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "439ef0f7-eef0-437d-a590-de6d43ee747d")
+		(property "Reference" "R65"
+			(at 149.86 62.23 90)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "4.7K/0603/5%"
+			(at 149.86 64.77 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 149.86 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 149.86 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 149.86 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8c9c6db6-5562-4d31-9a4c-c63e670a9538")
+		)
+		(pin "2"
+			(uuid "1c201bcc-1e91-4a21-b867-e17f04038270")
+		)
+		(instances
+			(project ""
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/114da911-fa7d-4c1e-8760-58a6309b4697"
+					(reference "R72")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/138ec4f0-940d-4966-9628-b38ed9ce5159"
+					(reference "R67")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/2c05d20f-fe64-4da4-a96b-7bebf0be1e8f"
+					(reference "R68")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/5fbdea54-c0cb-47de-a4f0-5372ead273e2"
+					(reference "R70")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7a89c8e8-7e7d-44be-8ed9-2d57a2e3d3dd"
+					(reference "R65")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7ac26ecc-d6c8-46df-982f-a208b7e7c3a8"
+					(reference "R69")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d030c90f-33e3-4bb4-afc2-849670b4e5ba"
+					(reference "R71")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d756341d-8807-450a-bc5d-b3e32a03528b"
+					(reference "R66")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:IRLZ44N")
+		(at 162.56 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4fdcfec0-2983-455a-93d2-10d3904fd176")
+		(property "Reference" "Q2"
+			(at 168.91 88.8999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AOD4184A/C99124"
+			(at 168.91 91.4399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+			(at 167.64 92.075 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/AOD4184A/100337.html?spm=sc.it.xds.a___sc.gbn.xh1.zy.n&lcsc_vid=R1JdUABUElEMVQJUFFUKUAACQldZAwcCFgIIXlJeTlQxVlNRQVFaVVBfT1hXXjsOAxUeFF5JWAIASQYPGQZABAsLWA%3D%3D"
+			(at 167.64 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "47A Id, 55V Vds, 22mOhm Rds Single N-Channel HEXFET Power MOSFET, TO-220AB"
+			(at 162.56 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5c0ec7ec-e1a3-48d1-a40c-cb28d1d473fd")
+		)
+		(pin "2"
+			(uuid "e8362cb1-e6c5-465c-aa5d-e1ad1f1014c6")
+		)
+		(pin "3"
+			(uuid "94a67702-1afa-48bc-a06f-87b40c33eb16")
+		)
+		(instances
+			(project "precharge_controller_board"
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/114da911-fa7d-4c1e-8760-58a6309b4697"
+					(reference "Q8")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/138ec4f0-940d-4966-9628-b38ed9ce5159"
+					(reference "Q4")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/2c05d20f-fe64-4da4-a96b-7bebf0be1e8f"
+					(reference "Q3")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/5fbdea54-c0cb-47de-a4f0-5372ead273e2"
+					(reference "Q5")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7a89c8e8-7e7d-44be-8ed9-2d57a2e3d3dd"
+					(reference "Q2")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7ac26ecc-d6c8-46df-982f-a208b7e7c3a8"
+					(reference "Q6")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d030c90f-33e3-4bb4-afc2-849670b4e5ba"
+					(reference "Q7")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d756341d-8807-450a-bc5d-b3e32a03528b"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Driver_FET:ZXGD3002E6")
+		(at 109.22 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "64b819fb-548b-4aeb-879f-daabcb67d651")
+		(property "Reference" "U2"
+			(at 111.3633 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SL27511A/C46061828"
+			(at 111.3633 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 109.22 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.diodes.com/_files/datasheets/ZXGD3002E6.pdf"
+			(at 100.33 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "是一款4A峰值源电流和8A峰值灌电流驱动的单通道、高速、低侧栅极驱动器，能够有效且安全地驱动MOSFET、IGBT和新兴的WBG功率开关。低传播延迟和紧凑的SOT23封装可实现数百kHz的快速开关。非常适合服务器和电信电源的同步整流驱动，其中同步MOSFET的死区时间精度直接影响转换器的效率。宽VDD工作范围为4.5V至20V，可有效驱动MOSFET或GaN功率开关。集成的欠压锁定（UVLO）保护可确保在异常条件下输出保持低电平。独立输入范围为 -5V至24V，可确保在寄生电感引起的下冲或过冲情况下稳定运行。输入阈值与TTL输入兼容。"
+			(at 109.22 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "80f319e0-fb40-417f-b147-6f001ed376d2")
+		)
+		(pin "1"
+			(uuid "bbca3931-3c88-4a93-9cc8-f3a8832c50f9")
+		)
+		(pin "6"
+			(uuid "a2023e5b-32c7-4e51-85e5-4be4cbcd842c")
+		)
+		(pin "2"
+			(uuid "b4fba934-d75c-49e6-b6ef-765799886ff1")
+		)
+		(pin "3"
+			(uuid "205b5ad3-3acf-4e5c-b614-7f36973c90a2")
+		)
+		(pin "5"
+			(uuid "88b5a8b1-a0ad-4884-a51c-752a2f5fe80c")
+		)
+		(instances
+			(project "precharge_controller_board"
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/114da911-fa7d-4c1e-8760-58a6309b4697"
+					(reference "U12")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/138ec4f0-940d-4966-9628-b38ed9ce5159"
+					(reference "U8")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/2c05d20f-fe64-4da4-a96b-7bebf0be1e8f"
+					(reference "U7")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/5fbdea54-c0cb-47de-a4f0-5372ead273e2"
+					(reference "U9")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7a89c8e8-7e7d-44be-8ed9-2d57a2e3d3dd"
+					(reference "U2")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7ac26ecc-d6c8-46df-982f-a208b7e7c3a8"
+					(reference "U10")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d030c90f-33e3-4bb4-afc2-849670b4e5ba"
+					(reference "U11")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d756341d-8807-450a-bc5d-b3e32a03528b"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:SS34")
+		(at 158.75 77.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "78dd3c5c-ba29-45da-8502-a434f8f3f756")
+		(property "Reference" "D8"
+			(at 158.4325 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SS34"
+			(at 158.4325 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 158.75 81.915 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
+			(at 158.75 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "40V 3A Schottky Diode, SMA"
+			(at 158.75 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "545e5bae-952d-4f44-ad74-2bb58e1b1627")
+		)
+		(pin "2"
+			(uuid "e94b0872-ca52-489b-a3f3-32e024d8d988")
+		)
+		(instances
+			(project "precharge_controller_board"
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/114da911-fa7d-4c1e-8760-58a6309b4697"
+					(reference "D14")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/138ec4f0-940d-4966-9628-b38ed9ce5159"
+					(reference "D10")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/2c05d20f-fe64-4da4-a96b-7bebf0be1e8f"
+					(reference "D9")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/5fbdea54-c0cb-47de-a4f0-5372ead273e2"
+					(reference "D11")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7a89c8e8-7e7d-44be-8ed9-2d57a2e3d3dd"
+					(reference "D8")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7ac26ecc-d6c8-46df-982f-a208b7e7c3a8"
+					(reference "D12")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d030c90f-33e3-4bb4-afc2-849670b4e5ba"
+					(reference "D13")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d756341d-8807-450a-bc5d-b3e32a03528b"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Polyfuse")
+		(at 176.53 77.47 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8e1ec025-d950-431f-9770-c9eb89792429")
+		(property "Reference" "F10"
+			(at 176.53 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BSMD1812-200-30V/C960026"
+			(at 183.134 74.168 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_1812_4532Metric"
+			(at 181.61 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 176.53 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "df1584bb-75ed-43b6-9e12-34bf6f586c9d")
+		)
+		(pin "1"
+			(uuid "1b213db5-a7b9-4e1a-82d4-425b988db940")
+		)
+		(instances
+			(project ""
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/114da911-fa7d-4c1e-8760-58a6309b4697"
+					(reference "F17")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/138ec4f0-940d-4966-9628-b38ed9ce5159"
+					(reference "F12")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/2c05d20f-fe64-4da4-a96b-7bebf0be1e8f"
+					(reference "F13")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/5fbdea54-c0cb-47de-a4f0-5372ead273e2"
+					(reference "F15")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7a89c8e8-7e7d-44be-8ed9-2d57a2e3d3dd"
+					(reference "F10")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7ac26ecc-d6c8-46df-982f-a208b7e7c3a8"
+					(reference "F14")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d030c90f-33e3-4bb4-afc2-849670b4e5ba"
+					(reference "F16")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d756341d-8807-450a-bc5d-b3e32a03528b"
+					(reference "F11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_Elektuur:R")
+		(at 128.27 92.71 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9a9e137c-f209-41fb-a091-457ee47ba82b")
+		(property "Reference" "R26"
+			(at 128.27 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22R/0805/16V"
+			(at 128.27 92.71 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 128.27 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "resistor"
+			(at 128.27 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Indicator" "+"
+			(at 125.095 95.885 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "W"
+			(at 131.445 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "dd67c93e-ab1c-420f-b145-5ec60fb9d5fe")
+		)
+		(pin "1"
+			(uuid "0cac8f93-b46d-4cde-b4c4-696a7b649d7f")
+		)
+		(instances
+			(project "precharge_controller_board"
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/114da911-fa7d-4c1e-8760-58a6309b4697"
+					(reference "R44")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/138ec4f0-940d-4966-9628-b38ed9ce5159"
+					(reference "R32")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/2c05d20f-fe64-4da4-a96b-7bebf0be1e8f"
+					(reference "R29")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/5fbdea54-c0cb-47de-a4f0-5372ead273e2"
+					(reference "R35")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7a89c8e8-7e7d-44be-8ed9-2d57a2e3d3dd"
+					(reference "R26")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7ac26ecc-d6c8-46df-982f-a208b7e7c3a8"
+					(reference "R38")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d030c90f-33e3-4bb4-afc2-849670b4e5ba"
+					(reference "R41")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d756341d-8807-450a-bc5d-b3e32a03528b"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_Elektuur:R")
+		(at 156.21 101.6 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c921a054-d26f-476f-8657-876defe894c3")
+		(property "Reference" "R28"
+			(at 158.75 101.5999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10K/0805/16V"
+			(at 156.21 101.6 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 156.21 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "resistor"
+			(at 156.21 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Indicator" "+"
+			(at 159.385 104.775 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "W"
+			(at 153.67 98.425 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "5b31cdb9-f52a-4e05-81e8-ab5080077fc1")
+		)
+		(pin "1"
+			(uuid "49e8a500-feb3-4eb1-bd52-7e8c83bc5bf6")
+		)
+		(instances
+			(project "precharge_controller_board"
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/114da911-fa7d-4c1e-8760-58a6309b4697"
+					(reference "R46")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/138ec4f0-940d-4966-9628-b38ed9ce5159"
+					(reference "R34")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/2c05d20f-fe64-4da4-a96b-7bebf0be1e8f"
+					(reference "R31")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/5fbdea54-c0cb-47de-a4f0-5372ead273e2"
+					(reference "R37")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7a89c8e8-7e7d-44be-8ed9-2d57a2e3d3dd"
+					(reference "R28")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7ac26ecc-d6c8-46df-982f-a208b7e7c3a8"
+					(reference "R40")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d030c90f-33e3-4bb4-afc2-849670b4e5ba"
+					(reference "R43")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d756341d-8807-450a-bc5d-b3e32a03528b"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_Elektuur:R")
+		(at 138.43 87.63 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cc20fb78-0edb-486a-9b6e-67dd55e5ba75")
+		(property "Reference" "R27"
+			(at 138.43 83.82 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22R/0805/16V"
+			(at 138.43 87.63 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 138.43 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "resistor"
+			(at 138.43 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Indicator" "+"
+			(at 135.255 90.805 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "W"
+			(at 141.605 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "4003e00d-9997-4a0d-a1b8-ae1d18f40756")
+		)
+		(pin "1"
+			(uuid "daf81b95-c84e-4ab3-9d08-86b4f25fdcbe")
+		)
+		(instances
+			(project "precharge_controller_board"
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/114da911-fa7d-4c1e-8760-58a6309b4697"
+					(reference "R45")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/138ec4f0-940d-4966-9628-b38ed9ce5159"
+					(reference "R33")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/2c05d20f-fe64-4da4-a96b-7bebf0be1e8f"
+					(reference "R30")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/5fbdea54-c0cb-47de-a4f0-5372ead273e2"
+					(reference "R36")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7a89c8e8-7e7d-44be-8ed9-2d57a2e3d3dd"
+					(reference "R27")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7ac26ecc-d6c8-46df-982f-a208b7e7c3a8"
+					(reference "R39")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d030c90f-33e3-4bb4-afc2-849670b4e5ba"
+					(reference "R42")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d756341d-8807-450a-bc5d-b3e32a03528b"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_Elektuur:C")
+		(at 105.41 68.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e16a5b74-3732-4fb5-9dcf-6c7eb92ab696")
+		(property "Reference" "C2"
+			(at 109.22 67.3099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF/0805/16V"
+			(at 109.22 69.8499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 105.41 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "capacitor, non-polarized/bipolar"
+			(at 105.41 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Indicator" "+"
+			(at 104.14 65.405 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "V"
+			(at 104.775 71.755 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "fe4a796c-a1ab-482f-b116-c776e452db4e")
+		)
+		(pin "1"
+			(uuid "7377f548-a6f5-4f5c-b494-ee660a3e8038")
+		)
+		(instances
+			(project "precharge_controller_board"
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/114da911-fa7d-4c1e-8760-58a6309b4697"
+					(reference "C31")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/138ec4f0-940d-4966-9628-b38ed9ce5159"
+					(reference "C25")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/2c05d20f-fe64-4da4-a96b-7bebf0be1e8f"
+					(reference "C3")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/5fbdea54-c0cb-47de-a4f0-5372ead273e2"
+					(reference "C28")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7a89c8e8-7e7d-44be-8ed9-2d57a2e3d3dd"
+					(reference "C2")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/7ac26ecc-d6c8-46df-982f-a208b7e7c3a8"
+					(reference "C29")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d030c90f-33e3-4bb4-afc2-849670b4e5ba"
+					(reference "C30")
+					(unit 1)
+				)
+				(path "/e3501380-7f3a-480d-93f7-9ff6d896c272/d756341d-8807-450a-bc5d-b3e32a03528b"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

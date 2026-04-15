@@ -4,4 +4,5 @@
   (lib (name "SW_Push_SPST_TS-1088-AR02016")(type "KiCad")(uri "${KIPRJMOD}/SW_Push_SPST_TS-1088-AR02016.pretty")(options "")(descr ""))
   (lib (name "Fuse_Bourns_MF-RG300")(type "KiCad")(uri "${KIPRJMOD}/Fuse_Bourns_MF-RG300.pretty")(options "")(descr ""))
   (lib (name "L_CommonModeChoke_TDK_ACT45B-101-2P-TL003")(type "KiCad")(uri "${KIPRJMOD}/L_CommonModeChoke_TDK_ACT45B-101-2P-TL003.pretty")(options "")(descr ""))
+  (lib (name "connect")(type "KiCad")(uri "${KIPRJMOD}/connect.pretty")(options "")(descr ""))
 )
