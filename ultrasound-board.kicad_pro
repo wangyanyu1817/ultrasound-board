@@ -37,14 +37,14 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.0,
-          "height": 0.95,
-          "width": 0.9
+          "drill": 1.1,
+          "height": 2.0,
+          "width": 2.0
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
-        "silk_text_size_h": 0.8,
-        "silk_text_size_v": 0.8,
+        "silk_text_size_h": 1.0,
+        "silk_text_size_v": 1.0,
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
@@ -457,27 +457,24 @@
       "single_global_label": "ignore",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
-      "undefined_netclass": "error",
       "unit_value_mismatch": "error",
       "unresolved_variable": "error",
       "wire_dangling": "error"
     }
   },
   "libraries": {
-    "pinned_footprint_libs": [
-      "connect"
-    ],
+    "pinned_footprint_libs": [],
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "precharge_controller_board.kicad_pro",
+    "filename": "ultrasound-board.kicad_pro",
     "version": 3
   },
   "net_settings": {
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.1,
+        "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -512,7 +509,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.4,
         "diff_pair_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
@@ -522,7 +519,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.5,
+        "track_width": 0.6,
         "via_diameter": 0.9,
         "via_drill": 0.6,
         "wire_width": 12
@@ -561,23 +558,7 @@
       },
       {
         "netclass": "Default",
-        "pattern": "OUT*"
-      },
-      {
-        "netclass": "+24V",
-        "pattern": "+24V"
-      },
-      {
-        "netclass": "+24V",
-        "pattern": "/24V-5V/24V_Diod"
-      },
-      {
-        "netclass": "+24V",
-        "pattern": "/24V-5V/24V_filter"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "GND"
+        "pattern": "*"
       }
     ]
   },
@@ -734,48 +715,8 @@
       "24V-5V"
     ],
     [
-      "7a89c8e8-7e7d-44be-8ed9-2d57a2e3d3dd",
-      "COIL_DRIVER1"
-    ],
-    [
       "dceb7bb7-f56d-439e-b192-81dd3651ae43",
       "STM32F103C8Tx"
-    ],
-    [
-      "d756341d-8807-450a-bc5d-b3e32a03528b",
-      "COIL_DRIVER"
-    ],
-    [
-      "138ec4f0-940d-4966-9628-b38ed9ce5159",
-      "COIL_DRIVER2"
-    ],
-    [
-      "2c05d20f-fe64-4da4-a96b-7bebf0be1e8f",
-      "COIL_DRIVER3"
-    ],
-    [
-      "7ac26ecc-d6c8-46df-982f-a208b7e7c3a8",
-      "COIL_DRIVER4"
-    ],
-    [
-      "5fbdea54-c0cb-47de-a4f0-5372ead273e2",
-      "COIL_DRIVER5"
-    ],
-    [
-      "d030c90f-33e3-4bb4-afc2-849670b4e5ba",
-      "COIL_DRIVER6"
-    ],
-    [
-      "114da911-fa7d-4c1e-8760-58a6309b4697",
-      "COIL_DRIVER7"
-    ],
-    [
-      "465962d4-5da1-47c9-b59f-a7c8f8b55313",
-      "RS485"
-    ],
-    [
-      "922eab78-0a61-4db2-8548-a0381f9a3eca",
-      "ISOLATE_DI"
     ]
   ],
   "text_variables": {}
